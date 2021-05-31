@@ -1,4 +1,4 @@
-MinerHat make use of your Minecraft server's spared time to mine cryptocurrency for you.
+MinerHat makes use of your Minecraft server's spare time to mine cryptocurrency for you.
 
 This tutorial shows you how to mine Monero(XMR) with XMRig on your server.
 
@@ -14,7 +14,7 @@ If your server is running Windows, change your miner policy (at `./plugins/EusMi
 
 ## STEP 3
 
-Run `minerhatadmin reload` in the console, then `minerhatadmin start` to see if the miner works.
+Run `minerhatadmin reload`, then `minerhatadmin start` in the console to see if the miner works.
 
 If you did it right, you would see the following output:
 ```
