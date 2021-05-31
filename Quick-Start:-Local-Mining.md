@@ -21,3 +21,7 @@ If you did it right, you would see the following output:
 [EusMinerHat] Started mining
 [EusMinerHat] The miner has been launched.
 ```
+
+## STEP 4
+
+Change start command in the miner policy to the one that's provided by your mining pool.
