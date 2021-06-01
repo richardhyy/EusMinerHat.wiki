@@ -12,6 +12,8 @@ Be sure you've started your server at least once after putting EusMinerHat in yo
 
 If your server is running Windows, change your miner policy (at `./plugins/EusMinerHat/miner/xmrig.json`) by adding extension name to the first arg in the start command: `"startCommand": "xmrig -o ..."` → `"startCommand": "xmrig.exe -o ..."`
 
+> For *nix users: There's currently a known issue that prevents default miner policy from working properly. Please change the first argument in the start command from `xmrig` to `./xmrig` to fix it. Sorry for the inconvenience.
+
 ## STEP 3
 
 Run `minerhatadmin reload`, then `minerhatadmin start` in the console to see if the miner works.
